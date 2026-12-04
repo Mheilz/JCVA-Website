@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>JC VA Agency Philippines</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="JC VA Agency Philippines provides professional virtual assistant services to help businesses streamline operations, increase productivity, and manage tasks efficiently. Let our expert VAs handle your administrative, marketing, and customer service needs.">
+  <meta name="keywords"
+    content="virtual assistant services, professional VA, business support, administrative assistance, virtual assistants, remote assistant, marketing support, customer service outsourcing, virtual assistant agency">
+
+  <!-- Favicons -->
+  <link href="assets/img/jc-favicon.png" rel="icon">
+  <link href="assets/img/jc-apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+      background: #10151d;
+      color: #f6f8fb;
+      font-family: "DM Sans", sans-serif;
+    }
+
+    .stage {
+      --mint: #8fe0c3;
+      position: relative;
+      isolation: isolate;
+      min-height: 680px;
+      height: 100svh;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 48%,
+          #202b38 0,
+          #131b26 38%,
+          #10151d 78%);
+    }
+
+    .grain {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      opacity: 0.11;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.24'/%3E%3C/svg%3E");
+    }
+
+    .gridbg {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      opacity: 0.12;
+      background-image:
+        linear-gradient(#ffffff0d 1px, transparent 1px),
+        linear-gradient(90deg, #ffffff0d 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse, black 10%, transparent 75%);
+    }
+
+    @keyframes breathe {
+      to {
+        transform: translate(8vw, -5vh) scale(1.12);
+        opacity: 0.22;
+      }
+    }
+
+    .orb {
+      position: absolute;
+      z-index: -1;
+      width: 48vw;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.12;
+      animation: breathe 9s ease-in-out infinite alternate;
+    }
+
+    .orb.a {
+      background: #3da888;
+      left: -24vw;
+      top: 5vh;
+    }
+
+    .orb.b {
+      background: #536fd1;
+      right: -24vw;
+      bottom: -18vh;
+      animation-delay: -5s;
+    }
+
+    .sequence {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 80px 6vw 78px;
+    }
+
+    .scene {
+      position: absolute;
+      width: min(1120px, 88vw);
+      height: min(620px, 72vh);
+      min-height: 390px;
+      opacity: 0;
+      transform: scale(0.96);
+      filter: blur(4px);
+      animation: scene 28s linear infinite;
+      animation-delay: var(--delay, 0s);
+      pointer-events: none;
+    }
+
+    .scene:nth-child(1) {
+      --delay: 0s;
+    }
+
+    .scene:nth-child(2) {
+      --delay: 5.6s;
+    }
+
+    .scene:nth-child(3) {
+      --delay: 11.2s;
+    }
+
+    .scene:nth-child(4) {
+      --delay: 16.8s;
+    }
+
+    .scene:nth-child(5) {
+      --delay: 22.4s;
+    }
+
+    @keyframes scene {
+
+      0%,
+      2% {
+        opacity: 0;
+        transform: scale(0.96);
+        filter: blur(4px);
+      }
+
+      5%,
+      18% {
+        opacity: 1;
+        transform: scale(1);
+        filter: blur(0);
+      }
+
+      21%,
+      100% {
+        opacity: 0;
+        transform: scale(1.035);
+        filter: blur(4px);
+      }
+    }
+
+    .copy {
+      font-family: Manrope, sans-serif;
+    }
+
+    .mint {
+      color: #8fe0c3;
+    }
+
+    .board {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #ffffff24;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #202c3bf0, #141d28e8);
+      box-shadow:
+        0 35px 100px #0006,
+        inset 0 1px #ffffff17;
+    }
+
+    .board:before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 42px;
+      border-bottom: 1px solid #ffffff13;
+      background: #ffffff08;
+    }
+
+    .board-top {
+      position: absolute;
+      inset: 0 0 auto;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #95a1b0;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+    }
+
+    .lights {
+      position: absolute;
+      top: 17px;
+      left: 17px;
+      display: flex;
+      gap: 6px;
+    }
+
+    .lights i {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #697482;
+    }
+
+    .board-content {
+      position: absolute;
+      inset: 56px 18px 18px;
+    }
+
+    .note {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .note:nth-child(2) {
+      animation-delay: -1s;
+    }
+
+    .note:nth-child(3) {
+      animation-delay: -2s;
+    }
+
+    .note:nth-child(4) {
+      animation-delay: -0.5s;
+    }
+
+    .note:nth-child(5) {
+      animation-delay: -1.5s;
+    }
+
+    @keyframes float {
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    .note b,
+    .result b,
+    .routecard b {
+      display: block;
+      color: #8fe0c3;
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .note small {
+      display: block;
+      margin-top: 7px;
+      color: #9caaba;
+      font-size: 9px;
+    }
+
+    .gather .note {
+      animation-name: gather;
+    }
+
+    .gather .note:nth-child(1) {
+      --x: 25px;
+      --y: 15px;
+    }
+
+    .gather .note:nth-child(2) {
+      --x: 0px;
+      --y: 8px;
+    }
+
+    .gather .note:nth-child(3) {
+      --x: -25px;
+      --y: 15px;
+    }
+
+    .gather .note:nth-child(4) {
+      --x: 15px;
+      --y: -10px;
+    }
+
+    .gather .note:nth-child(5) {
+      --x: -15px;
+      --y: -10px;
+    }
+
+    @keyframes gather {
+
+      0%,
+      15% {
+        translate: 0 0;
+        opacity: 0.85;
+      }
+
+      52%,
+      73% {
+        translate: var(--x) var(--y);
+        opacity: 1;
+      }
+
+      100% {
+        translate: 0 0;
+        opacity: 0.85;
+      }
+    }
+
+    .task {
+      opacity: 0;
+      animation: taskin 5.6s ease-in-out infinite;
+    }
+
+    .gather .task {
+      animation-name: taskin;
+    }
+
+    @keyframes taskin {
+
+      0%,
+      43% {
+        opacity: 0;
+        scale: 0.9;
+      }
+
+      52%,
+      75% {
+        opacity: 1;
+        scale: 1;
+      }
+
+      100% {
+        opacity: 0;
+        scale: 1.03;
+      }
+    }
+
+    .result {
+      opacity: 0;
+      animation: pop 3.2s ease both infinite;
+      animation-delay: var(--d, 0s);
+    }
+
+    @keyframes pop {
+
+      0%,
+      20% {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      45%,
+      80% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .chip {
+      opacity: 0;
+      animation: chipin 4s ease both infinite;
+      animation-delay: var(--d, 0s);
+    }
+
+    @keyframes chipin {
+
+      0%,
+      20% {
+        opacity: 0;
+        transform: translateY(10px) scale(0.95);
+      }
+
+      40%,
+      80% {
+        opacity: 1;
+        transform: none;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .chip:before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--c, #8fe0c3);
+      margin: 0 7px 1px 0;
+    }
+
+    .step-icon {
+      animation: stepglow 4s ease-in-out infinite;
+    }
+
+    @keyframes stepglow {
+
+      0%,
+      100% {
+        border-color: #ffffff28;
+        box-shadow: 0 10px 30px #0004;
+      }
+
+      50% {
+        border-color: #8fe0c377;
+        box-shadow: 0 0 30px #8fe0c340;
+      }
+    }
+
+    .connector:after {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 6px;
+      height: 5px;
+      border-radius: 50%;
+      background: white;
+      box-shadow: 0 0 14px 4px #8fe0c3;
+      animation: travel 3s linear infinite;
+    }
+
+    @keyframes travel {
+      to {
+        left: 100%;
+      }
+    }
+
+    .route path {
+      fill: none;
+      stroke: #8fe0c36b;
+      stroke-width: 2;
+      stroke-dasharray: 7 8;
+      animation: dash 8s linear infinite;
+    }
+
+    .route circle {
+      fill: #8fe0c3;
+      filter: drop-shadow(0 0 7px #8fe0c3);
+    }
+
+    .route .moving {
+      animation: move 5s ease-in-out infinite;
+    }
+
+    @keyframes dash {
+      to {
+        stroke-dashoffset: -120;
+      }
+    }
+
+    @keyframes move {
+      0% {
+        cx: 60;
+        cy: 155;
+      }
+
+      30% {
+        cx: 230;
+        cy: 65;
+      }
+
+      62% {
+        cx: 405;
+        cy: 125;
+      }
+
+      100% {
+        cx: 570;
+        cy: 48;
+      }
+    }
+
+    .brand-in {
+      animation: brandin 4s ease both infinite;
+    }
+
+    .brand-ring:after {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border: 1px solid #8fe0c355;
+      border-radius: 30px;
+      animation: ring 3s ease-out infinite;
+    }
+
+    @keyframes ring {
+      to {
+        transform: scale(1.25);
+        opacity: 0;
+      }
+    }
+
+    @keyframes brandin {
+
+      0%,
+      12% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+      }
+
+      30%,
+      100% {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .tag-in {
+      animation: tagin 4s ease both infinite;
+    }
+
+    @keyframes tagin {
+
+      0%,
+      30% {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      48%,
+      100% {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .progress i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: #8fe0c3;
+      animation: progress 28s linear infinite;
+    }
+
+    @keyframes progress {
+      to {
+        width: 100%;
+      }
+    }
+
+    .paused * {
+      animation-play-state: paused !important;
+    }
+
+    .replay .scene,
+    .replay .progress i {
+      animation-name: none !important;
+    }
+
+    .replay .scene:first-child {
+      opacity: 1;
+      filter: none;
+      transform: none;
+      pointer-events: auto;
+    }
+
+    .replay .scene:nth-child(n + 2) {
+      opacity: 0;
+    }
+
+    .replay .progress i {
+      width: 0;
+    }
+
+    @media (max-width: 700px) {
+      .stage {
+        min-height: 700px;
+      }
+
+      .sequence {
+        padding: 92px 5vw 86px;
+      }
+
+      .scene {
+        width: 90vw;
+        height: min(610px, 72vh);
+        min-height: 500px;
+      }
+
+      .scene-layout {
+        grid-template-columns: 1fr !important;
+        align-content: center;
+        gap: 18px !important;
+      }
+
+      .scene-copy {
+        max-width: 100%;
+      }
+
+      .scene-copy h1 {
+        font-size: clamp(34px, 9vw, 48px) !important;
+      }
+
+      .scene-copy p {
+        font-size: 13px !important;
+      }
+
+      .board {
+        height: 310px !important;
+      }
+
+      .board-content {
+        inset: 52px 10px 10px;
+      }
+
+      .note {
+        padding: 8px !important;
+        font-size: 10px !important;
+      }
+
+      .note small {
+        font-size: 8px;
+      }
+
+      .workflow {
+        gap: 2px !important;
+      }
+
+      .step-label {
+        font-size: 9px !important;
+      }
+
+      .step-small {
+        font-size: 8px !important;
+      }
+
+      .step-icon {
+        width: 43px !important;
+        height: 43px !important;
+        border-radius: 13px !important;
+      }
+
+      .route-card {
+        width: 112px !important;
+        padding: 8px !important;
+        font-size: 9px !important;
+      }
+
+      .topline {
+        top: 20px !important;
+        left: 5% !important;
+        right: 5% !important;
+        font-size: 8px !important;
+        letter-spacing: 0.14em !important;
+      }
+
+      .controls {
+        right: 5% !important;
+        bottom: 24px !important;
+      }
+
+      .hint {
+        display: none !important;
+      }
+
+      .progress {
+        bottom: 17px !important;
+        left: 5% !important;
+        right: 5% !important;
+      }
+    }
+
+    @media (max-width: 390px) {
+      .board {
+        height: 290px !important;
+      }
+
+      .board-content {
+        inset: 51px 7px 8px;
+      }
+
+      .gather-grid {
+        gap: 5px !important;
+      }
+
+      .note {
+        min-height: 67px !important;
+      }
+
+      .service-results {
+        gap: 5px !important;
+      }
+
+      .result {
+        padding: 8px !important;
+        font-size: 9px !important;
+      }
+
+      .chip {
+        padding: 6px 8px !important;
+        font-size: 9px !important;
+      }
+
+      .workflow {
+        width: 100% !important;
+      }
+
+      .route-card {
+        width: 98px !important;
+      }
+
+      .rc2 {
+        left: 25% !important;
+      }
+
+      .rc3 {
+        right: 10% !important;
+      }
+
+      .rc4 {
+        right: 0 !important;
+      }
+
+      .scene-copy .eyebrow {
+        font-size: 9px !important;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .orb,
+      .scene,
+      .note,
+      .task,
+      .result,
+      .chip,
+      .step-icon,
+      .connector:after,
+      .route path,
+      .route .moving,
+      .brand-in,
+      .brand-ring:after,
+      .tag-in,
+      .progress i {
+        animation: none !important;
+      }
+
+      .scene {
+        display: none;
+        opacity: 1;
+        filter: none;
+        transform: none;
+      }
+
+      .scene:first-child {
+        display: grid;
+      }
+
+      .note,
+      .task,
+      .result,
+      .chip {
+        opacity: 1;
+        translate: none;
+        transform: none;
+      }
+
+      .task {
+        display: none;
+      }
+    }
+
+    @font-face {
+      font-family: 'Agency';
+      src: url('assets/fonts/Agency.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    .jcva_logo {
+      font-family: 'Agency', sans-serif;
+      color: #848482;
+      font-size: 24px;
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    .justified-text {
+      text-align: justify;
+    }
+
+    select.form-control {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      background: #fff url("data:image/svg+xml;utf8,<svg fill='%23000' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>") no-repeat right 10px center;
+      background-size: 16px 16px;
+      padding-right: 35px;
+      border-radius: 6px;
+      border: 1px solid #ced4da;
+      cursor: pointer;
+    }
+
+    select.form-control:focus {
+      outline: none;
+      border-color: #0d6efd;
+      box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(-2deg)
+      }
+
+      50% {
+        transform: translateY(-12px) rotate(1deg)
+      }
+    }
+
+    @keyframes pulseGlow {
+
+      0%,
+      100% {
+        opacity: .45;
+        transform: scale(.94)
+      }
+
+      50% {
+        opacity: .8;
+        transform: scale(1.06)
+      }
+    }
+
+    @keyframes drift {
+      from {
+        transform: translateX(-8px)
+      }
+
+      to {
+        transform: translateX(8px)
+      }
+    }
+
+    .float-card {
+      animation: float 5s ease-in-out infinite
+    }
+
+    .float-card.delay {
+      animation-delay: -2.4s
+    }
+
+    .glow {
+      animation: pulseGlow 7s ease-in-out infinite
+    }
+
+    .drift {
+      animation: drift 4s ease-in-out infinite alternate
+    }
+
+    .tab-panel[hidden] {
+      display: none
+    }
+
+    .tab-panel {
+      animation: panelIn .45s cubic-bezier(.2, .8, .2, 1) both
+    }
+
+    @keyframes panelIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+      }
+    }
+
+    @keyframes bob {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(-2deg)
+      }
+
+      50% {
+        transform: translateY(-9px) rotate(2deg)
+      }
+    }
+
+    @keyframes orbit {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    @keyframes reveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    .value-card {
+      transform-style: preserve-3d;
+      will-change: transform
+    }
+
+    .value-card:hover .art {
+      transform: translateZ(32px) scale(1.06)
+    }
+
+    .art {
+      transition: transform .4s cubic-bezier(.2, .8, .2, 1)
+    }
+
+    .bob {
+      animation: bob 5s ease-in-out infinite
+    }
+
+    .bob-delay {
+      animation: bob 5.8s ease-in-out -2.7s infinite
+    }
+
+    .orbit {
+      animation: orbit 24s linear infinite
+    }
+
+    .value-card:hover .orbit {
+      animation-duration: 8s
+    }
+
+    .copy-reveal {
+      animation: reveal .55s ease both
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+      }
+    }
+
+    @keyframes enter {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(.98)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1)
+      }
+    }
+
+    @keyframes orbit {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .service-card {
+      animation: enter .6s cubic-bezier(.2, .8, .2, 1) both;
+      transform-style: preserve-3d;
+      will-change: transform
+    }
+
+    .service-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), var(--glow), transparent 72%);
+      transition: opacity .3s
+    }
+
+    .service-card:hover::before {
+      opacity: 1
+    }
+
+    .service-icon {
+      transform: translateZ(24px);
+      transition: transform .35s cubic-bezier(.2, .8, .2, 1)
+    }
+
+    .service-card:hover .service-icon {
+      transform: translateZ(38px) rotate(-6deg) scale(1.08)
+    }
+
+    .orbit-ring {
+      animation: orbit 22s linear infinite
+    }
+
+    .service-card:hover .orbit-ring {
+      animation-duration: 8s
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+      }
+    }
+
+    @keyframes profileIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    @keyframes floatOrb {
+
+      0%,
+      100% {
+        transform: translateY(0) scale(1)
+      }
+
+      50% {
+        transform: translateY(-10px) scale(1.035)
+      }
+    }
+
+    .profile-copy {
+      animation: profileIn .45s ease both
+    }
+
+    .portrait-glow {
+      animation: floatOrb 7s ease-in-out infinite
+    }
+
+    .team-tab[aria-selected="true"] .thumb-ring {
+      box-shadow: 0 0 0 2px #0f766e, 0 0 0 5px #ccfbf1
+    }
+
+    .member-strip {
+      scrollbar-width: thin;
+      scrollbar-color: #cbd5e1 transparent
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+      }
+    }
+  </style>
+
+</head>
+
+<body class="index-page antialiased">
+
+  <main class="stage" id="stage">
+    <div class="orb a"></div>
+    <div class="orb b"></div>
+    <div class="gridbg"></div>
+    <div class="grain"></div>
+    <header
+      class="topline absolute left-[7%] right-[7%]  z-10 flex items-center justify-between text-[10px] tracking-[.22em] text-slate-400 uppercase max-sm:top-5 max-sm:left-[5%] max-sm:right-[5%]">
+      <span>
+        <img src="assets/img/JCVA-removebg-preview.png" alt="JC VA Agency logo"
+          class="h-12 w-12 sm:h-14 sm:w-14 xl:h-[200px] xl:w-[200px] object-contain" />
+      </span><span>Good people.
+        Great
+        support.</span>
+    </header>
+    <div class="sequence">
+      <!-- Scene 1 -->
+      <section class="scene gather grid grid-cols-2 items-center gap-10" aria-label="Organizing the day">
+        <div class="scene-copy">
+          <div class="eyebrow text-[11px] font-bold uppercase tracking-[.24em] text-[#8fe0c3]">
+            01 — Organizing the day
+          </div>
+          <h1 class="copy mt-5 text-[clamp(38px,5vw,62px)] font-bold leading-[1.04] tracking-[-.05em]">
+            From scattered<br />to
+            <em class="not-italic text-[#8fe0c3]">sorted.</em>
+          </h1>
+          <p class="mt-5 max-w-lg text-[clamp(14px,1.45vw,17px)] text-slate-300">
+            A dozen little requests. One clear plan for the day.
+          </p>
+        </div>
+        <div class="board h-[390px]">
+          <div class="lights"><i></i><i></i><i></i></div>
+          <div class="board-top">TODAY'S INBOX</div>
+          <div class="board-content gather-grid grid grid-cols-3 grid-rows-2 gap-3">
+            <div class="note rounded-xl border border-white/10 bg-white/[.06] p-3 text-xs text-slate-100">
+              <b>Client note</b>Book a call for Thursday<small>9:12 AM · Email</small>
+            </div>
+            <div class="note rounded-xl border border-white/10 bg-white/[.06] p-3 text-xs text-slate-100">
+              <b>Quick task</b>Update the product listings<small>9:18 AM · Message</small>
+            </div>
+            <div class="note rounded-xl border border-white/10 bg-white/[.06] p-3 text-xs text-slate-100">
+              <b>Reminder</b>Reply to new inquiries<small>9:27 AM · Inbox</small>
+            </div>
+            <div class="note rounded-xl border border-white/10 bg-white/[.06] p-3 text-xs text-slate-100">
+              <b>Content idea</b>Share this week's new arrivals<small>9:34 AM · Voice note</small>
+            </div>
+            <div class="note rounded-xl border border-white/10 bg-white/[.06] p-3 text-xs text-slate-100">
+              <b>Follow up</b>Confirm the property viewing<small>9:42 AM · Message</small>
+            </div>
+            <div class="task col-span-3 flex items-center gap-3 rounded-xl bg-slate-100 p-3 text-slate-900 shadow-xl">
+              <span
+                class="grid h-7 w-7 place-items-center rounded-lg bg-emerald-100 font-bold text-emerald-700">✓</span><span><strong
+                  class="text-sm">Today's priorities are ready</strong><small class="block text-slate-500">5 requests
+                  organized into a clear task list</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Scene 2 -->
+      <section class="scene grid grid-cols-2 items-center gap-10" aria-label="Finding the right support">
+        <div class="scene-copy">
+          <div class="eyebrow text-[11px] font-bold uppercase tracking-[.24em] text-[#8fe0c3]">
+            02 — Finding the right support
+          </div>
+          <h1 class="copy mt-5 text-[clamp(38px,5vw,62px)] font-bold leading-[1.04] tracking-[-.05em]">
+            The right help,<br /><em class="not-italic text-[#8fe0c3]">right away.</em>
+          </h1>
+          <p class="mt-5 max-w-lg text-[clamp(14px,1.45vw,17px)] text-slate-300">
+            One smart search connects each need to a JCVA specialist.
+          </p>
+        </div>
+        <div class="board h-[390px]">
+          <div class="lights"><i></i><i></i><i></i></div>
+          <div class="board-top">JCVA SERVICE MATCH</div>
+          <div class="board-content">
+            <div class="flex h-12 items-center gap-3 rounded-xl bg-slate-100 px-4 text-sm text-slate-600 shadow-lg">
+              <span
+                class="relative h-4 w-4 rounded-full border-2 border-slate-400 after:absolute after:-bottom-1 after:-right-1 after:h-2 after:w-0.5 after:rotate-[-45deg] after:bg-slate-400"></span>Find
+              support for today's priorities…
+            </div>
+            <div class="service-results mt-5 grid grid-cols-3 gap-3">
+              <div class="result rounded-xl border border-white/10 bg-white/[.07] p-3 text-[11px]" style="--d: 0s">
+                <b>Customer care</b><span>Reply to new inquiries</span>
+              </div>
+              <div class="result rounded-xl border border-white/10 bg-white/[.07] p-3 text-[11px]" style="--d: 0.3s">
+                <b>Social media</b><span>Share this week's arrivals</span>
+              </div>
+              <div class="result rounded-xl border border-white/10 bg-white/[.07] p-3 text-[11px]" style="--d: 0.6s">
+                <b>Real estate VA</b><span>Confirm property viewing</span>
+              </div>
+            </div>
+            <div class="mt-5 flex flex-wrap justify-center gap-2">
+              <span class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 0.1s; --c: #8fe0c3">Administrative support</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 0.25s; --c: #a8c9ff">Customer care</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 0.4s; --c: #d4bdff">Social media</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 0.55s; --c: #8fe0c3">Content marketing</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 0.7s; --c: #a8c9ff">E-commerce support</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 0.85s; --c: #d4bdff">Personal assistance</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 1s; --c: #8fe0c3">Real estate VA</span><span
+                class="chip rounded-lg border border-white/15 bg-white/[.06] px-3 py-2 text-[10px]"
+                style="--d: 1.15s; --c: #a8c9ff">Specialized services</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Scene 3 -->
+      <section class="scene grid grid-cols-2 items-center gap-10" aria-label="Coordinating the work">
+        <div class="scene-copy">
+          <div class="eyebrow text-[11px] font-bold uppercase tracking-[.24em] text-[#8fe0c3]">
+            03 — Coordinating the work
+          </div>
+          <h1 class="copy mt-5 text-[clamp(38px,5vw,62px)] font-bold leading-[1.04] tracking-[-.05em]">
+            Every detail,<br /><em class="not-italic text-[#8fe0c3]">in sync.</em>
+          </h1>
+          <p class="mt-5 max-w-lg text-[clamp(14px,1.45vw,17px)] text-slate-300">
+            The right people, connected in one smooth workflow.
+          </p>
+        </div>
+        <div class="board h-[390px]">
+          <div class="lights"><i></i><i></i><i></i></div>
+          <div class="board-top">A CONNECTED JCVA WORKFLOW</div>
+          <div class="board-content flex flex-col justify-center">
+            <div class="workflow relative grid grid-cols-4 items-center gap-2 text-center">
+              <div
+                class="connector absolute left-[12%] right-[12%] top-8 h-px bg-gradient-to-r from-[#8fe0c3] via-[#7895dd] to-[#d4bdff]">
+              </div>
+              <div class="step relative z-[1]">
+                <div
+                  class="step-icon mx-auto mb-3 grid h-[66px] w-[66px] place-items-center rounded-[20px] border border-white/15 bg-[#202c39] text-2xl text-[#8fe0c3]">
+                  ⌑
+                </div>
+                <label class="step-label text-xs text-slate-200">Admin</label><small
+                  class="step-small mt-1 block text-[10px] text-slate-400">Organize</small>
+              </div>
+              <div class="step relative z-[1]">
+                <div
+                  class="step-icon mx-auto mb-3 grid h-[66px] w-[66px] place-items-center rounded-[20px] border border-white/15 bg-[#202c39] text-2xl text-[#8fe0c3]"
+                  style="animation-delay: 0.6s">
+                  ♡
+                </div>
+                <label class="step-label text-xs text-slate-200">Customer care</label><small
+                  class="step-small mt-1 block text-[10px] text-slate-400">Respond</small>
+              </div>
+              <div class="step relative z-[1]">
+                <div
+                  class="step-icon mx-auto mb-3 grid h-[66px] w-[66px] place-items-center rounded-[20px] border border-white/15 bg-[#202c39] text-2xl text-[#8fe0c3]"
+                  style="animation-delay: 1.2s">
+                  ✳
+                </div>
+                <label class="step-label text-xs text-slate-200">Content &amp; social</label><small
+                  class="step-small mt-1 block text-[10px] text-slate-400">Engage</small>
+              </div>
+              <div class="step relative z-[1]">
+                <div
+                  class="step-icon mx-auto mb-3 grid h-[66px] w-[66px] place-items-center rounded-[20px] border border-white/15 bg-[#202c39] text-2xl text-[#8fe0c3]"
+                  style="animation-delay: 1.8s">
+                  ↗
+                </div>
+                <label class="step-label text-xs text-slate-200">Commerce &amp; more</label><small
+                  class="step-small mt-1 block text-[10px] text-slate-400">Grow</small>
+              </div>
+            </div>
+            <p class="mt-8 text-center text-[9px] tracking-[.1em] text-slate-500">
+              PERSONAL ASSISTANCE · REAL ESTATE VA · SPECIALIZED SERVICES
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Scene 4 -->
+      <section class="scene grid grid-cols-2 items-center gap-10" aria-label="Moving work forward">
+        <div class="scene-copy">
+          <div class="eyebrow text-[11px] font-bold uppercase tracking-[.24em] text-[#8fe0c3]">
+            04 — Moving work forward
+          </div>
+          <h1 class="copy mt-5 text-[clamp(38px,5vw,62px)] font-bold leading-[1.04] tracking-[-.05em]">
+            A clear path<br />to
+            <em class="not-italic text-[#8fe0c3]">done.</em>
+          </h1>
+          <p class="mt-5 max-w-lg text-[clamp(14px,1.45vw,17px)] text-slate-300">
+            From the first request to the final follow-through.
+          </p>
+        </div>
+        <div class="board h-[390px]">
+          <div class="lights"><i></i><i></i><i></i></div>
+          <div class="board-top">REQUEST → COMPLETION</div>
+          <div class="board-content">
+            <svg class="route absolute inset-[5%_5%_5%_5%] h-[90%] w-[90%]" viewBox="0 0 640 220"
+              preserveAspectRatio="none">
+              <path d="M60 155 C130 155 160 65 230 65 S335 125 405 125 S500 48 570 48" />
+              <circle cx="60" cy="155" r="7" />
+              <circle cx="230" cy="65" r="6" />
+              <circle cx="405" cy="125" r="6" />
+              <circle cx="570" cy="48" r="7" />
+              <circle class="moving" cx="60" cy="155" r="4" />
+            </svg>
+            <div
+              class="route-card rc1 absolute bottom-[7%] left-[2%] w-[130px] rounded-xl border border-white/10 bg-[#1d2936] p-3 text-[10px] shadow-xl">
+              <b>01 · Request</b>New inquiry received
+            </div>
+            <div
+              class="route-card rc2 absolute left-[32%] top-[4%] w-[130px] rounded-xl border border-white/10 bg-[#1d2936] p-3 text-[10px] shadow-xl">
+              <b>02 · Assign</b>Matched to the right VA
+            </div>
+            <div
+              class="route-card rc3 absolute bottom-[12%] right-[16%] w-[130px] rounded-xl border border-white/10 bg-[#1d2936] p-3 text-[10px] shadow-xl">
+              <b>03 · In progress</b>Updates shared along the way
+            </div>
+            <div
+              class="route-card rc4 absolute right-[1%] top-[2%] w-[130px] rounded-xl border border-white/10 bg-[#1d2936] p-3 text-[10px] shadow-xl">
+              <b>04 · Complete</b>Handled, checked, followed up
+            </div>
+            <div class="absolute bottom-0 right-1 text-[9px] uppercase tracking-[.14em] text-[#8fe0c3]">
+              ✓ &nbsp;Handled with care
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Closing scene -->
+      <section class="scene final grid place-items-center text-center" aria-label="JC VA Agency closing message">
+        <div class="brand-in flex items-center gap-5 max-sm:flex-col">
+          <img src="assets/img/JCVA-removebg-preview.png" alt="JC VA Agency logo"
+            class="h-[180px] w-[180px] max-h-[35vh] max-w-[45vw] object-contain sm:h-[220px] sm:w-[220px]">
+        </div>
+        <div
+          class="tag-in absolute top-[68%] text-[clamp(16px,2vw,22px)] font-medium tracking-[-.025em] text-slate-200 max-sm:top-[67%]">
+          Good people. Great support.
+        </div>
+        <div class="tag-in absolute top-[78%] text-[10px] uppercase tracking-[.2em] text-slate-400 max-sm:top-[75%]">
+          Your day, in good hands.
+        </div>
+      </section>
+    </div>
+
+    <div class="progress absolute bottom-[5%] left-[7%] right-[7%] z-10 h-0.5 bg-white/10">
+      <i></i>
+    </div>
+    <div class="controls absolute bottom-[7.3%] right-[7%] z-20 flex gap-2 max-sm:bottom-6 max-sm:right-[5%]">
+      <button id="toggle"
+        class="rounded-lg border border-white/15 bg-[#17212b]/90 px-3 py-2 text-[10px] uppercase tracking-wider text-slate-200 transition hover:border-[#8fe0c3] hover:text-[#8fe0c3] focus:outline-none focus:ring-2 focus:ring-[#8fe0c3]">
+        Pause</button><button id="restart"
+        class="rounded-lg border border-white/15 bg-[#17212b]/90 px-3 py-2 text-[10px] uppercase tracking-wider text-slate-200 transition hover:border-[#8fe0c3] hover:text-[#8fe0c3] focus:outline-none focus:ring-2 focus:ring-[#8fe0c3]">
+        Replay
+      </button>
+    </div>
+
+  </main>
+
+  <!-- ABOUT HERO -->
+  <section id="about"
+    class="relative isolate overflow-hidden bg-white py-20 sm:py-28 bg-[#f7f8fc] font-sans text-slate-900 antialiased selection:bg-teal-200">
+    <div class="pointer-events-none absolute -right-24 -top-28 -z-10 h-96 w-96 rounded-full bg-teal-100/70 blur-3xl">
+    </div>
+    <div class="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2 lg:gap-20 lg:px-8">
+      <div class="reveal">
+        <span
+          class="inline-flex items-center gap-2 rounded-full border border-teal-100 bg-teal-50 px-4 py-2 text-xs font-bold uppercase tracking-[.16em] text-teal-800"><span
+            class="h-2 w-2 rounded-full bg-teal-500"></span> Your behind-the-scenes advantage</span>
+        <h1 class="mt-7 max-w-xl text-5xl font-semibold leading-[1.04] tracking-[-.055em] text-slate-950 sm:text-6xl">
+          More room to focus on <span class="text-teal-700">what matters.</span></h1>
+        <p class="mt-7 max-w-xl text-lg leading-8 text-slate-600">We pride ourselves on our professionalism,
+          dedication, and ability to adapt to each client's needs. From managing emails and scheduling appointments to
+          customer service and specialized administrative support, JC VA Agency helps boost productivity and
+          efficiency.</p>
+        <p class="mt-4 max-w-xl text-base leading-7 text-slate-500">Our skilled, reliable virtual assistants deliver
+          exceptional support across a variety of industries.</p>
+        <a href="#about_us"
+          class="group mt-8 inline-flex items-center gap-3 rounded-full bg-slate-950 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-slate-900/15 transition duration-300 hover:-translate-y-1 hover:bg-teal-700 focus:outline-none focus:ring-4 focus:ring-teal-200">Get
+          to know us <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></a>
+      </div>
+      <!-- Animated CSS illustration: no image dependency. -->
+      <div class="relative mx-auto aspect-square w-full max-w-[540px] [perspective:1000px]"
+        aria-label="Illustration of a virtual assistant workspace" role="img">
+        <div
+          class="glow absolute inset-[8%] rounded-full bg-gradient-to-br from-teal-200 via-cyan-100 to-indigo-100 blur-2xl">
+        </div>
+        <div
+          class="absolute inset-[8%] rounded-[42%] border border-white/80 bg-gradient-to-br from-teal-50 to-indigo-50 shadow-[inset_0_2px_20px_#ffffff,0_30px_80px_#0f766e20]"
+          style="transform:rotate(-8deg)"></div>
+        <div class="absolute left-[15%] top-[21%] h-3 w-3 rounded-full bg-teal-400 shadow-[0_0_25px_8px_#5eead455]">
+        </div>
+        <div class="drift absolute right-[16%] top-[31%] h-2 w-2 rounded-full bg-indigo-400"></div>
+        <div
+          class="float-card absolute left-[12%] top-[22%] w-[68%] rounded-3xl border border-white/90 bg-white/90 p-5 shadow-[0_25px_70px_#19364a20] backdrop-blur sm:p-7"
+          style="transform:translateZ(45px)">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="grid h-11 w-11 place-items-center rounded-2xl bg-teal-100 text-lg text-teal-800">✦</div>
+              <div>
+                <div class="text-sm font-bold text-slate-800">Your day, organized</div>
+                <div class="mt-1 text-xs text-slate-400">A little more breathing room</div>
+              </div>
+            </div><span class="rounded-full bg-emerald-50 px-2.5 py-1 text-[10px] font-bold text-emerald-700">ON
+              TRACK</span>
+          </div>
+          <div class="mt-6 space-y-3">
+            <div class="flex items-center gap-3 rounded-xl bg-slate-50 p-3"><span
+                class="grid h-8 w-8 place-items-center rounded-lg bg-indigo-100 text-indigo-600">✉</span>
+              <div class="flex-1">
+                <div class="h-2 w-24 rounded bg-slate-200"></div>
+                <div class="mt-2 h-1.5 w-36 max-w-full rounded bg-slate-100"></div>
+              </div><span class="text-[10px] text-slate-400">Inbox</span>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-slate-50 p-3"><span
+                class="grid h-8 w-8 place-items-center rounded-lg bg-amber-100 text-amber-700">◷</span>
+              <div class="flex-1">
+                <div class="h-2 w-28 rounded bg-slate-200"></div>
+                <div class="mt-2 h-1.5 w-20 rounded bg-slate-100"></div>
+              </div><span class="text-[10px] text-slate-400">Schedule</span>
+            </div>
+          </div>
+          <div class="mt-5 flex items-center gap-2 border-t border-slate-100 pt-4">
+            <div class="flex -space-x-2"><span
+                class="grid h-7 w-7 place-items-center rounded-full border-2 border-white bg-teal-200 text-[9px] font-bold text-teal-800">VA</span><span
+                class="grid h-7 w-7 place-items-center rounded-full border-2 border-white bg-indigo-200 text-[9px] font-bold text-indigo-800">JC</span>
+            </div><span class="text-xs text-slate-500">A dependable team, in your corner</span>
+          </div>
+        </div>
+        <div
+          class="float-card delay absolute bottom-[15%] right-[8%] w-[48%] rounded-2xl border border-white bg-white/95 p-4 shadow-[0_20px_50px_#19364a22] backdrop-blur sm:p-5"
+          style="transform:translateZ(80px)">
+          <div class="flex items-center justify-between"><span class="text-xs font-semibold text-slate-500">Focus
+              time</span><span class="text-xs font-bold text-teal-700">Protected</span></div>
+          <div class="mt-3 flex items-end gap-1.5"><span class="h-5 flex-1 rounded-t bg-teal-100"></span><span
+              class="h-8 flex-1 rounded-t bg-teal-200"></span><span
+              class="h-6 flex-1 rounded-t bg-teal-300"></span><span
+              class="h-11 flex-1 rounded-t bg-teal-500"></span><span
+              class="h-9 flex-1 rounded-t bg-teal-300"></span><span
+              class="h-14 flex-1 rounded-t bg-teal-600"></span><span class="h-10 flex-1 rounded-t bg-teal-400"></span>
+          </div>
+          <div class="mt-2 text-[10px] text-slate-400">More time for your next big idea</div>
+        </div>
+        <div
+          class="absolute bottom-[18%] left-[9%] grid h-14 w-14 place-items-center rounded-2xl border border-white bg-white/80 text-2xl shadow-lg shadow-teal-900/10">
+          ✧</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US / INTERACTIVE TABS -->
+  <section id="about_us" class="relative overflow-hidden py-20 sm:py-28">
+    <div class="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-indigo-100/70 blur-3xl"></div>
+    <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center"><span
+          class="text-xs font-bold uppercase tracking-[.18em] text-teal-700">The people behind the progress</span>
+        <h2 class="mt-4 text-4xl font-semibold tracking-[-.05em] text-white sm:text-5xl">Enabling your growth
+          <span class="text-teal-700">with our professionals.</span>
+        </h2>
+        <p class="mt-5 text-base leading-7 text-slate-500">Thoughtful support, built around the way your business
+          works.</p>
+      </div>
+      <div class="mt-14 grid gap-8 lg:grid-cols-[280px_1fr] lg:gap-12">
+        <div class="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible" role="tablist"
+          aria-label="Learn about JC VA Agency">
+          <button id="tab-why"
+            class="about-tab group flex min-w-max items-center gap-3 rounded-2xl border border-teal-700 bg-teal-700 px-5 py-4 text-left text-sm font-semibold text-white shadow-lg shadow-teal-900/15 transition hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-teal-200 lg:w-full"
+            role="tab" aria-selected="true" aria-controls="panel-why" tabindex="0"><span
+              class="grid h-9 w-9 place-items-center rounded-xl bg-white/15">✦</span>Why choose us?<span
+              class="ml-auto hidden text-lg lg:inline">→</span></button>
+          <button id="tab-mission"
+            class="about-tab group flex min-w-max items-center gap-3 rounded-2xl border border-slate-200 bg-white/70 px-5 py-4 text-left text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-200 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200 lg:w-full"
+            role="tab" aria-selected="false" aria-controls="panel-mission" tabindex="-1"><span
+              class="grid h-9 w-9 place-items-center rounded-xl bg-amber-100 text-amber-700">↗</span>Our mission<span
+              class="ml-auto hidden text-lg lg:inline">→</span></button>
+          <button id="tab-vision"
+            class="about-tab group flex min-w-max items-center gap-3 rounded-2xl border border-slate-200 bg-white/70 px-5 py-4 text-left text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-200 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200 lg:w-full"
+            role="tab" aria-selected="false" aria-controls="panel-vision" tabindex="-1"><span
+              class="grid h-9 w-9 place-items-center rounded-xl bg-indigo-100 text-indigo-700">◎</span>Our vision<span
+              class="ml-auto hidden text-lg lg:inline">→</span></button>
+        </div>
+        <div
+          class="min-h-[430px] rounded-[28px] border border-white bg-white/80 p-6 shadow-[0_25px_70px_#192b4510] backdrop-blur sm:p-10"
+          id="about-panels">
+          <div id="panel-why" class="tab-panel" role="tabpanel" aria-labelledby="tab-why">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+              <div><span class="text-xs font-bold uppercase tracking-[.16em] text-teal-700">The JC difference</span>
+                <h3 class="mt-2 text-3xl font-semibold tracking-[-.04em] text-slate-950">Why work with our agency?
+                </h3>
+              </div><span class="rounded-full bg-teal-50 px-3 py-1.5 text-xs font-semibold text-teal-800">Support that
+                scales with you</span>
+            </div>
+            <div class="mt-8 grid gap-3 sm:grid-cols-2">
+              <article
+                class="reason rounded-2xl border border-slate-100 bg-slate-50/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
+                <span class="grid h-10 w-10 place-items-center rounded-xl bg-teal-100 text-lg text-teal-800">✓</span>
+                <h4 class="mt-4 font-bold">Pre-trained &amp; skilled VAs</h4>
+                <p class="mt-2 text-sm leading-6 text-slate-500">Professionals equipped to deliver results from day
+                  one.</p>
+              </article>
+              <article
+                class="reason rounded-2xl border border-slate-100 bg-slate-50/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
+                <span
+                  class="grid h-10 w-10 place-items-center rounded-xl bg-indigo-100 text-lg text-indigo-700">↻</span>
+                <h4 class="mt-4 font-bold">Replacement guarantee</h4>
+                <p class="mt-2 text-sm leading-6 text-slate-500">Seamless continuity with zero downtime risks.</p>
+              </article>
+              <article
+                class="reason rounded-2xl border border-slate-100 bg-slate-50/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
+                <span class="grid h-10 w-10 place-items-center rounded-xl bg-amber-100 text-lg text-amber-700">✳</span>
+                <h4 class="mt-4 font-bold">Hassle-free payroll &amp; HR</h4>
+                <p class="mt-2 text-sm leading-6 text-slate-500">We handle compliance, admin, and payouts stress-free.
+                </p>
+              </article>
+              <article
+                class="reason rounded-2xl border border-slate-100 bg-slate-50/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
+                <span class="grid h-10 w-10 place-items-center rounded-xl bg-sky-100 text-lg text-sky-700">↗</span>
+                <h4 class="mt-4 font-bold">Scalable solutions</h4>
+                <p class="mt-2 text-sm leading-6 text-slate-500">Flexible support that grows with your business needs.
+                </p>
+              </article>
+              <article
+                class="reason rounded-2xl border border-slate-100 bg-slate-50/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
+                <span class="grid h-10 w-10 place-items-center rounded-xl bg-rose-100 text-lg text-rose-700">◇</span>
+                <h4 class="mt-4 font-bold">Compliance minded</h4>
+                <p class="mt-2 text-sm leading-6 text-slate-500">Aligned with legal, data security, and industry
+                  standards.</p>
+              </article>
+              <article
+                class="reason rounded-2xl border border-slate-100 bg-slate-50/80 p-5 transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:bg-white hover:shadow-xl hover:shadow-teal-900/5">
+                <span
+                  class="grid h-10 w-10 place-items-center rounded-xl bg-violet-100 text-lg text-violet-700">$</span>
+                <h4 class="mt-4 font-bold">Cost efficient</h4>
+                <p class="mt-2 text-sm leading-6 text-slate-500">High-quality support without the overhead expenses.
+                </p>
+              </article>
+            </div>
+          </div>
+          <div id="panel-mission" class="tab-panel" role="tabpanel" aria-labelledby="tab-mission" hidden><span
+              class="text-xs font-bold uppercase tracking-[.16em] text-amber-700">What drives us</span>
+            <h3 class="mt-3 text-3xl font-semibold tracking-[-.04em] text-slate-950">Our mission</h3>
+            <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">Our mission is to empower businesses by
+              providing reliable, skilled, and dedicated virtual assistants who help streamline operations, enhance
+              productivity, and elevate customer experiences.</p>
+            <p class="mt-4 max-w-2xl leading-7 text-slate-500">We are committed to fostering long-term partnerships
+              with our clients by offering tailored, cost-effective solutions that meet their unique needs and
+              objectives.</p>
+            <p class="mt-4 max-w-2xl leading-7 text-slate-500">Our goal is to help businesses thrive in an
+              increasingly digital world, allowing our clients to focus on what matters most: growth and success.</p>
+            <div
+              class="mt-8 inline-flex items-center gap-3 rounded-2xl bg-amber-50 px-5 py-4 text-sm font-semibold text-amber-900">
+              <span class="text-xl">↗</span>Reliable people. Meaningful progress.
+            </div>
+          </div>
+          <div id="panel-vision" class="tab-panel" role="tabpanel" aria-labelledby="tab-vision" hidden><span
+              class="text-xs font-bold uppercase tracking-[.16em] text-indigo-700">Where we are headed</span>
+            <h3 class="mt-3 text-3xl font-semibold tracking-[-.04em] text-slate-950">Our vision</h3>
+            <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">Our vision is to be the leading provider of
+              virtual assistant services, known for our commitment to excellence, integrity, and innovation.</p>
+            <p class="mt-4 max-w-2xl leading-7 text-slate-500">We aim to transform the way businesses operate by
+              delivering exceptional support that drives efficiency, productivity, and success.</p>
+            <p class="mt-4 max-w-2xl leading-7 text-slate-500">We envision a world where businesses of all sizes have
+              the resources and support they need to flourish, and where our virtual assistants are recognized as
+              essential partners in their clients’ growth journey.</p>
+            <div
+              class="mt-8 inline-flex items-center gap-3 rounded-2xl bg-indigo-50 px-5 py-4 text-sm font-semibold text-indigo-900">
+              <span class="text-xl">◎</span>Every business has room to flourish.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Our Team -->
+  <section id="team" class="relative isolate overflow-hidden bg-[#edf7f5]">
+    <div
+      class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_40%,#d8eeeb_0%,transparent_47%),linear-gradient(115deg,#f7fbfa_0%,#edf7f5_55%,#e4f1ef_100%)]">
+    </div>
+    <div class="mx-auto max-w-7xl px-6 pb-8 pt-10 sm:px-10 sm:pt-14 lg:px-12">
+      <h2 class="mb-8 text-center text-4xl font-semibold tracking-[-.04em] text-teal-800 sm:mb-10 sm:text-5xl lg:text-6xl">Meet Our Team</h2>
+
+      <div class="grid min-h-[510px] items-center gap-4 lg:grid-cols-[.92fr_1.08fr] lg:gap-8">
+        <div class="profile-copy relative z-10 py-8 lg:py-12" id="profile-copy" aria-live="polite">
+          <p id="profile-kicker" class="text-[10px] font-bold uppercase tracking-[.2em] text-teal-800">Leadership · JC
+            VA Agency</p>
+          <h1 id="profile-name"
+            class="mt-4 max-w-xl text-4xl font-light leading-[1.05] tracking-[-.055em] text-slate-950 sm:text-5xl lg:text-6xl">
+            Christian Generao</h1>
+          <p id="profile-role" class="mt-3 text-base font-medium text-slate-600 sm:text-lg">President / CEO</p>
+          <div class="mt-6 h-px w-16 bg-teal-700/60"></div>
+          <p id="profile-bio" class="mt-6 max-w-lg text-sm leading-7 text-slate-600 sm:text-[15px]">The highest-ranking
+            executive within the organization and is responsible for providing strategic leadership, vision, and
+            direction.</p>
+          <div id="profile-social" class="mt-7 flex gap-2"></div>
+          <div class="mt-10 flex items-center gap-3"><button id="prev-member"
+              class="grid h-10 w-10 place-items-center rounded-full border border-slate-400/70 text-lg text-slate-700 transition hover:border-teal-700 hover:bg-teal-800 hover:text-white focus:outline-none focus:ring-4 focus:ring-teal-200"
+              aria-label="Previous team member">←</button><button id="next-member"
+              class="grid h-10 w-10 place-items-center rounded-full border border-slate-400/70 text-lg text-slate-700 transition hover:border-teal-700 hover:bg-teal-800 hover:text-white focus:outline-none focus:ring-4 focus:ring-teal-200"
+              aria-label="Next team member">→</button><span id="profile-count"
+              class="ml-2 text-[10px] font-semibold tracking-[.16em] text-slate-500">01 <span
+                class="text-slate-300">/</span> 04</span></div>
+        </div>
+        <div class="relative flex h-[340px] items-end justify-center overflow-hidden sm:h-[440px] lg:h-[540px]">
+          <div
+            class="portrait-glow absolute bottom-0 h-[75%] w-[78%] rounded-t-[48%] bg-gradient-to-br from-[#d7eee9] via-[#c4e4dd] to-[#e9f1eb]">
+          </div>
+          <div
+            class="absolute bottom-[9%] h-px w-[88%] bg-gradient-to-r from-transparent via-teal-900/15 to-transparent">
+          </div><img id="profile-image" src="assets/img/team/ceo-nobg.png" alt="Christian Generao, President and CEO"
+            class="relative z-[1] h-full max-h-[530px] max-w-full object-contain object-bottom drop-shadow-[0_18px_26px_#193d3520] transition-opacity duration-300">
+          <div id="profile-initials"
+            class="relative z-[1] mb-8 hidden h-64 w-64 place-items-center rounded-full border border-white/70 bg-gradient-to-br from-teal-100 to-indigo-100 text-6xl font-light tracking-[-.08em] text-teal-800 shadow-[0_25px_65px_#245b4b20]">
+          </div>
+          <div
+            class="absolute bottom-5 right-3 z-[2] hidden rounded-full border border-white/80 bg-white/65 px-3 py-2 text-[9px] font-semibold uppercase tracking-[.12em] text-slate-500 backdrop-blur sm:block">
+            Meet the people behind your progress</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="border-t border-white/70 bg-white/45 backdrop-blur-md">
+      <div class="mx-auto flex max-w-7xl items-center gap-3 px-6 py-4 sm:px-10 lg:px-12">
+        <p class="shrink-0 pr-3 text-[9px] font-bold uppercase tracking-[.16em] text-slate-600">Our team
+        </p>
+        <div id="member-strip" class="member-strip flex min-w-0 flex-1 gap-2 overflow-x-auto pb-1" role="tablist"
+          aria-label="Select a team member"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values -->
+  <section id="values"
+    class="relative isolate overflow-hidden py-20 sm:py-28 min-h-screen bg-[#f5f7f7] font-sans text-slate-900 antialiased selection:bg-teal-200">
+    <div
+      class="pointer-events-none absolute -left-40 top-0 -z-10 h-[28rem] w-[28rem] rounded-full bg-teal-100/70 blur-3xl">
+    </div>
+    <div
+      class="pointer-events-none absolute -right-40 bottom-0 -z-10 h-[28rem] w-[28rem] rounded-full bg-indigo-100/70 blur-3xl">
+    </div>
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <header class="mx-auto max-w-2xl text-center">
+        <span
+          class="inline-flex items-center gap-2 rounded-full border border-teal-100 bg-white/70 px-4 py-2 text-[11px] font-bold uppercase tracking-[.18em] text-teal-800 shadow-sm"><span
+            class="h-2 w-2 rounded-full bg-teal-500 shadow-[0_0_0_4px_#14b8a620]"></span> The way we work</span>
+        <h1 class="mt-5 text-4xl font-semibold tracking-[-.055em] text-slate-950 sm:text-5xl">Our <span
+            class="text-teal-700">values</span></h1>
+        <p class="mt-3 text-base text-slate-500 sm:text-lg">What we value most</p>
+        <div class="mx-auto mt-6 h-1 w-14 rounded-full bg-gradient-to-r from-teal-400 to-indigo-400"></div>
+      </header>
+
+      <div class="mt-14 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+        <!-- Card 1 -->
+        <article
+          class="value-card group relative min-h-[390px] overflow-hidden rounded-[28px] border border-white bg-white/80 p-6 shadow-[0_18px_60px_#1f3b4d0c] backdrop-blur transition-[transform,box-shadow,border-color] duration-300 hover:border-teal-200 hover:shadow-[0_28px_70px_#0f766e20] sm:p-7"
+          data-tone="teal">
+          <div
+            class="absolute right-5 top-5 text-[11px] font-bold tracking-[.16em] text-slate-300 transition-colors group-hover:text-teal-600">
+            01 <span class="text-slate-200">/ 04</span></div>
+          <div class="art relative mx-auto mb-7 mt-4 grid h-40 w-40 place-items-center" aria-hidden="true">
+            <div
+              class="absolute inset-2 rounded-[34%] bg-gradient-to-br from-teal-100 to-cyan-50 shadow-[inset_0_2px_10px_#fff,0_15px_35px_#0f766e18]"
+              style="transform:rotate(-8deg)"></div>
+            <div class="orbit absolute inset-0 rounded-full border border-dashed border-teal-300/80"></div><span
+              class="absolute right-2 top-6 h-3 w-3 rounded-full bg-teal-400 shadow-[0_0_0_6px_#2dd4bf20]"></span>
+            <div
+              class="bob relative grid h-[76px] w-[76px] place-items-center rounded-[25px] bg-white text-teal-700 shadow-[0_14px_30px_#0f766e24,inset_0_1px_#fff]">
+              <svg viewBox="0 0 48 48" class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 35h28M13 30l8-9 6 5 9-13" />
+                <path d="M29 13h7v7" />
+                <circle cx="13" cy="30" r="2" fill="currentColor" stroke="none" />
+                <circle cx="21" cy="21" r="2" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <span
+              class="absolute bottom-2 left-3 rounded-full border border-white bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-teal-800 shadow-sm">Flow
+              state</span>
+          </div>
+          <div class="copy-reveal">
+            <h2 class="text-2xl font-semibold tracking-[-.04em] text-slate-900">Efficiency</h2>
+            <p class="mt-3 text-sm leading-6 text-slate-500">We streamline operations to ensure every task is completed
+              with speed and precision.</p>
+          </div>
+          <div
+            class="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-teal-400 to-cyan-300 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article
+          class="value-card group relative min-h-[390px] overflow-hidden rounded-[28px] border border-white bg-white/80 p-6 shadow-[0_18px_60px_#1f3b4d0c] backdrop-blur transition-[transform,box-shadow,border-color] duration-300 hover:border-indigo-200 hover:shadow-[0_28px_70px_#4f46e520] sm:p-7"
+          data-tone="indigo">
+          <div
+            class="absolute right-5 top-5 text-[11px] font-bold tracking-[.16em] text-slate-300 transition-colors group-hover:text-indigo-600">
+            02 <span class="text-slate-200">/ 04</span></div>
+          <div class="art relative mx-auto mb-7 mt-4 grid h-40 w-40 place-items-center" aria-hidden="true">
+            <div
+              class="absolute inset-2 rounded-[34%] bg-gradient-to-br from-indigo-100 to-sky-50 shadow-[inset_0_2px_10px_#fff,0_15px_35px_#4f46e518]"
+              style="transform:rotate(8deg)"></div>
+            <div class="orbit absolute inset-0 rounded-full border border-dashed border-indigo-300/80"
+              style="animation-direction:reverse"></div><span
+              class="absolute left-2 top-8 h-3 w-3 rounded-full bg-indigo-400 shadow-[0_0_0_6px_#818cf820]"></span>
+            <div
+              class="bob-delay relative grid h-[76px] w-[76px] place-items-center rounded-[25px] bg-white text-indigo-700 shadow-[0_14px_30px_#4f46e524,inset_0_1px_#fff]">
+              <svg viewBox="0 0 48 48" class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 7l14 6v10c0 9-6 15-14 18-8-3-14-9-14-18V13l14-6z" />
+                <path d="m17 24 5 5 10-11" />
+              </svg>
+            </div>
+            <span
+              class="absolute bottom-2 right-1 rounded-full border border-white bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-indigo-800 shadow-sm">Always
+              in your corner</span>
+          </div>
+          <div class="copy-reveal">
+            <h2 class="text-2xl font-semibold tracking-[-.04em] text-slate-900">Reliability</h2>
+            <p class="mt-3 text-sm leading-6 text-slate-500">Our virtual assistants are trained to be dependable,
+              ensuring that tasks are always handled.</p>
+          </div>
+          <div
+            class="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-indigo-400 to-sky-300 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article
+          class="value-card group relative min-h-[390px] overflow-hidden rounded-[28px] border border-white bg-white/80 p-6 shadow-[0_18px_60px_#1f3b4d0c] backdrop-blur transition-[transform,box-shadow,border-color] duration-300 hover:border-amber-200 hover:shadow-[0_28px_70px_#d9770620] sm:p-7"
+          data-tone="amber">
+          <div
+            class="absolute right-5 top-5 text-[11px] font-bold tracking-[.16em] text-slate-300 transition-colors group-hover:text-amber-600">
+            03 <span class="text-slate-200">/ 04</span></div>
+          <div class="art relative mx-auto mb-7 mt-4 grid h-40 w-40 place-items-center" aria-hidden="true">
+            <div
+              class="absolute inset-2 rounded-[34%] bg-gradient-to-br from-amber-100 to-rose-50 shadow-[inset_0_2px_10px_#fff,0_15px_35px_#d9770618]"
+              style="transform:rotate(-8deg)"></div>
+            <div class="orbit absolute inset-0 rounded-full border border-dashed border-amber-300/80"></div><span
+              class="absolute right-3 top-5 h-3 w-3 rounded-full bg-amber-400 shadow-[0_0_0_6px_#fbbf2420]"></span>
+            <div
+              class="bob relative grid h-[76px] w-[76px] place-items-center rounded-[25px] bg-white text-amber-700 shadow-[0_14px_30px_#d9770624,inset_0_1px_#fff]">
+              <svg viewBox="0 0 48 48" class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 17h19a7 7 0 0 1 0 14H13" />
+                <path d="m18 10-8 7 8 7M39 31H20a7 7 0 0 1 0-14h15" />
+                <path d="m30 38 8-7-8-7" />
+              </svg>
+            </div>
+            <span
+              class="absolute bottom-2 left-0 rounded-full border border-white bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-amber-800 shadow-sm">Made
+              to fit</span>
+          </div>
+          <div class="copy-reveal">
+            <h2 class="text-2xl font-semibold tracking-[-.04em] text-slate-900">Flexibility</h2>
+            <p class="mt-3 text-sm leading-6 text-slate-500">We provide customized solutions that are scalable and
+              adaptable to your needs.</p>
+          </div>
+          <div
+            class="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-amber-400 to-rose-300 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+        </article>
+        <!-- Card 4 -->
+        <article
+          class="value-card group relative min-h-[390px] overflow-hidden rounded-[28px] border border-white bg-white/80 p-6 shadow-[0_18px_60px_#1f3b4d0c] backdrop-blur transition-[transform,box-shadow,border-color] duration-300 hover:border-rose-200 hover:shadow-[0_28px_70px_#e11d4820] sm:p-7"
+          data-tone="rose">
+          <div
+            class="absolute right-5 top-5 text-[11px] font-bold tracking-[.16em] text-slate-300 transition-colors group-hover:text-rose-600">
+            04 <span class="text-slate-200">/ 04</span></div>
+          <div class="art relative mx-auto mb-7 mt-4 grid h-40 w-40 place-items-center" aria-hidden="true">
+            <div
+              class="absolute inset-2 rounded-[34%] bg-gradient-to-br from-rose-100 to-fuchsia-50 shadow-[inset_0_2px_10px_#fff,0_15px_35px_#e11d4818]"
+              style="transform:rotate(8deg)"></div>
+            <div class="orbit absolute inset-0 rounded-full border border-dashed border-rose-300/80"></div><span
+              class="absolute left-3 top-5 h-3 w-3 rounded-full bg-rose-400 shadow-[0_0_0_6px_#fb718520]"></span>
+            <div
+              class="bob-delay relative grid h-[76px] w-[76px] place-items-center rounded-[25px] bg-white text-rose-700 shadow-[0_14px_30px_#e11d4824,inset_0_1px_#fff]">
+              <svg viewBox="0 0 48 48" class="h-10 w-10" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M24 39S8 30 8 18a9 9 0 0 1 16-6 9 9 0 0 1 16 6c0 12-16 21-16 21z" />
+                <path d="M16 24h5l3-6 4 12 3-6h3" />
+              </svg>
+            </div>
+            <span
+              class="absolute bottom-2 right-0 rounded-full border border-white bg-white/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-rose-800 shadow-sm">With
+              you all the way</span>
+          </div>
+          <div class="copy-reveal">
+            <h2 class="text-2xl font-semibold tracking-[-.04em] text-slate-900">Commitment</h2>
+            <p class="mt-3 text-sm leading-6 text-slate-500">We are dedicated to supporting you, so you can concentrate
+              on your business growth.</p>
+          </div>
+          <div
+            class="absolute bottom-0 left-0 h-1 w-full origin-left scale-x-0 bg-gradient-to-r from-rose-400 to-fuchsia-300 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+  <!-- Services -->
+
+  <section id="services"
+    class="relative isolate overflow-hidden py-20 sm:py-28 bg-[#10151d] font-sans text-slate-900 antialiased selection:bg-teal-200"
+    style="background:radial-gradient(ellipse at 12% 10%, #173d39 0%, transparent 42%),radial-gradient(ellipse at 90% 86%, #292b52 0%, transparent 42%),linear-gradient(130deg, #111b25 0%, #10151d 55%, #121a25 100%)">
+    <div
+      class="pointer-events-none absolute -left-40 top-24 -z-10 h-[28rem] w-[28rem] rounded-full bg-teal-400/15 blur-3xl">
+    </div>
+    <div
+      class="pointer-events-none absolute -right-40 bottom-0 -z-10 h-[28rem] w-[28rem] rounded-full bg-indigo-400/15 blur-3xl">
+    </div>
+    <div class="mx-auto max-w-7xl px-6 lg:px-8">
+      <header class="mx-auto max-w-2xl text-center"><span
+          class="inline-flex items-center gap-2 rounded-full border border-teal-100 bg-white/80 px-4 py-2 text-[11px] font-bold uppercase tracking-[.18em] text-teal-800 shadow-sm"><span
+            class="h-2 w-2 rounded-full bg-teal-500 shadow-[0_0_0_4px_#14b8a620]"></span> Thoughtful support, tailored
+          to you</span>
+        <h1 class="mt-5 text-4xl font-semibold tracking-[-.055em] text-white sm:text-5xl">Our <span
+            class="text-teal-700">services</span></h1>
+        <p class="mt-4 text-base leading-7 text-slate-300 sm:text-lg">Flexible help for the work that keeps your
+          business moving.</p>
+      </header>
+      <div class="mt-10 flex flex-wrap justify-center gap-2" role="group" aria-label="Filter services">
+        <button
+          class="filter-btn rounded-full border border-teal-700 bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-teal-900/10 transition hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-teal-200"
+          data-filter="all" aria-pressed="true">All services <span class="ml-1 opacity-70">08</span></button>
+        <button
+          class="filter-btn rounded-full border border-slate-200 bg-white/80 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-300 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200"
+          data-filter="operations" aria-pressed="false">Operations</button>
+        <button
+          class="filter-btn rounded-full border border-slate-200 bg-white/80 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-300 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200"
+          data-filter="customer" aria-pressed="false">Customer care</button>
+        <button
+          class="filter-btn rounded-full border border-slate-200 bg-white/80 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-300 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200"
+          data-filter="marketing" aria-pressed="false">Marketing</button>
+        <button
+          class="filter-btn rounded-full border border-slate-200 bg-white/80 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-300 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200"
+          data-filter="personal" aria-pressed="false">Personal</button>
+        <button
+          class="filter-btn rounded-full border border-slate-200 bg-white/80 px-4 py-2.5 text-sm font-semibold text-slate-600 transition hover:-translate-y-0.5 hover:border-teal-300 hover:text-teal-800 focus:outline-none focus:ring-4 focus:ring-teal-200"
+          data-filter="real-estate" aria-pressed="false">Real estate</button>
+      </div>
+      <p id="filter-status" class="sr-only" aria-live="polite"></p>
+      <div id="service-grid" class="mt-8 grid gap-5 sm:grid-cols-2 xl:grid-cols-4"></div>
+      <div class="mt-10 text-center"><a href="#contact"
+          class="group inline-flex items-center gap-3 rounded-full bg-teal-700 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-slate-900/10 transition hover:-translate-y-1 hover:bg-teal-600 focus:outline-none focus:ring-4 focus:ring-teal-200">Let’s
+          talk about what you need <span class="transition-transform group-hover:translate-x-1"
+            aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+
+    const stage = document.getElementById("stage"),
+      toggle = document.getElementById("toggle"),
+      restart = document.getElementById("restart");
+    toggle.addEventListener("click", () => {
+      stage.classList.toggle("paused");
+      toggle.textContent = stage.classList.contains("paused")
+        ? "Play"
+        : "Pause";
+    });
+    restart.addEventListener("click", () => {
+      stage.classList.remove("paused", "replay");
+      toggle.textContent = "Pause";
+      void stage.offsetWidth;
+      stage.classList.add("replay");
+      setTimeout(() => stage.classList.remove("replay"), 50);
+    });
+    // Count once per session
+    fetch('count_once.php');
+
+    // Update the display only if the page includes a visitor-count element.
+    const visitorCounter = document.getElementById('visitor-count');
+    if (visitorCounter) {
+      function updateCounter() {
+        fetch('get_count.php')
+          .then(res => res.text())
+          .then(data => {visitorCounter.textContent = data;});
+      }
+      updateCounter();
+      setInterval(updateCounter, 60000);
+    }
+
+    const tabs = [...document.querySelectorAll('.about-tab')];
+    const panels = [...document.querySelectorAll('.tab-panel')];
+    function activateTab(tab, moveFocus = false) {
+      tabs.forEach((item) => {const active = item === tab; item.setAttribute('aria-selected', active); item.tabIndex = active ? 0 : -1; item.classList.toggle('bg-teal-700', active); item.classList.toggle('text-white', active); item.classList.toggle('border-teal-700', active); item.classList.toggle('shadow-lg', active); item.classList.toggle('bg-white/70', !active); item.classList.toggle('text-slate-600', !active); item.classList.toggle('border-slate-200', !active);});
+      panels.forEach(panel => {panel.hidden = panel.id !== tab.getAttribute('aria-controls');});
+      if (moveFocus) tab.focus();
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', event => {let next = index; if (event.key === 'ArrowDown' || event.key === 'ArrowRight') next = (index + 1) % tabs.length; else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length; else if (event.key === 'Home') next = 0; else if (event.key === 'End') next = tabs.length - 1; else return; event.preventDefault(); activateTab(tabs[next], true);});
+    });
+    const cards = [...document.querySelectorAll('.value-card')];
+    if (matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      cards.forEach(card => {
+        card.addEventListener('pointermove', event => {const r = card.getBoundingClientRect(), x = (event.clientX - r.left) / r.width, y = (event.clientY - r.top) / r.height; card.style.transform = `perspective(900px) rotateX(${(0.5 - y) * 7}deg) rotateY(${(x - 0.5) * 8}deg) translateY(-4px)`;});
+        card.addEventListener('pointerleave', () => card.style.transform = 'perspective(900px) rotateX(0) rotateY(0) translateY(0)');
+      });
+    }
+    const services = [
+      {title: 'General Administrative Services', group: 'operations', tone: 'teal', icon: '<path d="M8 12h8m-8 4h8m-8 4h5M7 4h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M14 4v5h5"/>', items: ['Email management and inbox organization', 'Calendar management and scheduling', 'Data entry and database management', 'Document preparation and formatting', 'Travel arrangements and itinerary planning']},
+      {title: 'Customer Support', group: 'customer', tone: 'indigo', icon: '<path d="M4 13v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v6H6a2 2 0 0 1-2-2v-4zm16 0h-3v6h1a2 2 0 0 0 2-2v-4zM17 19a5 5 0 0 1-5 3h-2"/>', items: ['Responding to emails and inquiries', 'Live chat support', 'Managing customer complaints and feedback', 'Handling phone support (if applicable)']},
+      {title: 'Social Media Management', group: 'marketing', tone: 'rose', icon: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4m-6.6 7 6.6 4.4"/>', items: ['Content creation and scheduling', 'Social media engagement and community management', 'Analytics and performance tracking', 'Profile setup and optimization']},
+      {title: 'Content & Marketing Support', group: 'marketing', tone: 'amber', icon: '<path d="m14 4 6 6M5 19l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L5 19z"/><path d="M4 22h16"/>', items: ['Blog writing and article creation', 'Graphic design for social media posts', 'Email marketing campaigns', 'SEO research and keyword optimization', 'Basic website updates']},
+      {title: 'E-commerce Support', group: 'operations', tone: 'sky', icon: '<path d="M5 8h14l1 13H4L5 8zM9 9V6a3 3 0 0 1 6 0v3"/><path d="M9 13v.01M15 13v.01"/>', items: ['Product listing and description writing', 'Order processing and fulfillment coordination', 'Inventory management', 'Customer service for online stores', 'Marketplace management (Amazon, Shopify, etc.)']},
+      {title: 'Personal Assistance', group: 'personal', tone: 'violet', icon: '<circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0M19 8h3m-1.5-1.5v3"/>', items: ['Appointment setting and reminders', 'Online research (e.g., vendors, pricing, competitors)', 'Personal travel planning', 'Event planning and coordination']},
+      {title: 'Real Estate Virtual Assistants', group: 'real-estate', tone: 'emerald', icon: '<path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1v-9z"/><path d="M8 11h.01M16 11h.01"/>', items: ['MLS Listing Management', 'Lead Generation & Follow-ups', 'Appointment Scheduling', 'Client Communication', 'Social Media for Realtors', 'Property Research']},
+      {title: 'Specialized Services', group: 'operations', tone: 'fuchsia', icon: '<path d="M5 4h14v16H5zM8 8h8m-8 4h8m-8 4h5"/><path d="M9 2v4m6-4v4"/>', items: ['Bookkeeping and invoicing', 'CRM management', 'Lead generation and prospecting', 'Recruitment and HR assistance', 'Project management']}
+    ];
+    const tone = {teal: ['bg-teal-100', 'text-teal-700', 'from-teal-400 to-cyan-300', '#99f6e4'], indigo: ['bg-indigo-100', 'text-indigo-700', 'from-indigo-400 to-sky-300', '#c7d2fe'], rose: ['bg-rose-100', 'text-rose-700', 'from-rose-400 to-pink-300', '#fecdd3'], amber: ['bg-amber-100', 'text-amber-700', 'from-amber-400 to-orange-300', '#fde68a'], sky: ['bg-sky-100', 'text-sky-700', 'from-sky-400 to-cyan-300', '#bae6fd'], violet: ['bg-violet-100', 'text-violet-700', 'from-violet-400 to-fuchsia-300', '#ddd6fe'], emerald: ['bg-emerald-100', 'text-emerald-700', 'from-emerald-400 to-teal-300', '#a7f3d0'], fuchsia: ['bg-fuchsia-100', 'text-fuchsia-700', 'from-fuchsia-400 to-purple-300', '#f5d0fe']};
+    const grid = document.getElementById('service-grid');
+    grid.innerHTML = services.map((s, i) => {const t = tone[s.tone]; return `<article class="service-card group relative isolate overflow-hidden rounded-[26px] border border-white bg-white/85 p-6 shadow-[0_18px_60px_#1f3b4d0c] backdrop-blur transition-[border-color,box-shadow] duration-300 hover:border-slate-200 hover:shadow-[0_28px_70px_#19384b18]" data-group="${s.group}" style="--glow:${t[3]};animation-delay:${i * 70}ms"><div class="absolute -right-12 -top-14 -z-10 h-36 w-36 rounded-full ${t[0]} opacity-50 blur-2xl transition-transform duration-500 group-hover:scale-150"></div><div class="flex items-start justify-between"><span class="service-icon grid h-14 w-14 place-items-center rounded-2xl ${t[0]} ${t[1]} shadow-[inset_0_1px_#fff,0_8px_18px_#1f3b4d12]"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="h-7 w-7">${s.icon}</svg></span><span class="text-[10px] font-bold tracking-[.15em] text-slate-300">${String(i + 1).padStart(2, '0')}</span></div><h2 class="mt-6 min-h-[3.5rem] text-xl font-semibold leading-snug tracking-[-.035em] text-slate-900">${s.title}</h2><ul class="mt-4 space-y-3">${s.items.map(item => `<li class="flex items-start gap-2.5 text-sm leading-5 text-slate-500"><span class="mt-0.5 grid h-4 w-4 flex-none place-items-center rounded-full ${t[0]} ${t[1]} text-[10px] font-bold" aria-hidden="true">✓</span><span>${item}</span></li>`).join('')}</ul><div class="mt-6 h-1 w-12 origin-left rounded-full bg-gradient-to-r ${t[2]} transition-all duration-500 group-hover:w-full"></div></article>`}).join('');
+    const buttons = [...document.querySelectorAll('.filter-btn')], status = document.getElementById('filter-status');
+    buttons.forEach(button => button.addEventListener('click', () => {const filter = button.dataset.filter; let count = 0; buttons.forEach(b => {const active = b === button; b.setAttribute('aria-pressed', active); b.classList.toggle('bg-teal-700', active); b.classList.toggle('border-teal-700', active); b.classList.toggle('text-white', active); b.classList.toggle('shadow-md', active); b.classList.toggle('bg-white/80', !active); b.classList.toggle('border-slate-200', !active); b.classList.toggle('text-slate-600', !active)}); grid.querySelectorAll('.service-card').forEach(card => {const show = filter === 'all' || card.dataset.group === filter; card.hidden = !show; if (show) count++}); status.textContent = `Showing ${count} ${count === 1 ? 'service' : 'services'}.`;}));
+    if (matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {grid.addEventListener('pointermove', event => {const card = event.target.closest('.service-card'); if (!card) return; const r = card.getBoundingClientRect(), x = (event.clientX - r.left) / r.width, y = (event.clientY - r.top) / r.height; card.style.setProperty('--mx', `${x * 100}%`); card.style.setProperty('--my', `${y * 100}%`); card.style.transform = `perspective(900px) rotateX(${(0.5 - y) * 4}deg) rotateY(${(x - 0.5) * 5}deg) translateY(-3px)`}); grid.addEventListener('pointerout', event => {const card = event.target.closest('.service-card'); if (card && !card.contains(event.relatedTarget)) card.style.transform = 'perspective(900px) rotateX(0) rotateY(0) translateY(0)'});}
+
+    const members = [
+      {name: 'Christian Generao', role: 'President / CEO', kicker: 'Leadership · JC VA Agency', bio: 'The highest-ranking executive within the organization and is responsible for providing strategic leadership, vision, and direction.', image: 'assets/img/team/ceo-nobg.png', alt: 'Christian Generao, President and CEO', social: []},
+      {name: 'Shiny Lynn Reyes', role: 'Executive Secretary', kicker: 'Executive support · JC VA Agency', bio: 'Provides high-level administrative support to senior executives, ensuring the smooth operation of executive offices.', image: 'assets/img/team/shiny-formal-nobg.png', social: []},
+      {name: 'Jeriel Ocampo', role: 'General Manager', kicker: 'Operations · JC VA Agency', bio: 'Oversees the daily operations, strategic planning, and overall performance of the organization.', image: 'assets/img/team/manager-nobg.png', social: [['f', 'https://www.facebook.com/jeriel.ocampo.332', 'Facebook']]},
+      {name: 'Alvin Lazona', role: 'Workforce Manager', kicker: 'Administrator · JC VA Agency', bio: 'General Administrator Manager Coordinates administrative systems, records, and internal support..', initials: 'AL', social: [['f', '', 'Facebook']]},
+      {name: 'Alfie Astillero ', role: 'Senior Operations Manager', kicker: 'Operations · JC VA Agency', bio: 'Senior Operations Manager Supports operations planning and keeps service delivery moving.', initials: 'AA', social: [['f', '', 'Facebook']]}
+    ];
+    const strip = document.getElementById('member-strip'), image = document.getElementById('profile-image'), initials = document.getElementById('profile-initials'); let current = 0;
+    strip.innerHTML = members.map((m, i) => '<button class="team-tab group flex min-w-[118px] flex-1 flex-col items-center rounded-2xl px-3 py-3 text-center transition hover:bg-white/70 focus:outline-none focus:ring-2 focus:ring-teal-600" role="tab" aria-selected="' + (i === 0) + '" aria-controls="profile-copy" tabindex="' + (i === 0 ? 0 : -1) + '" data-index="' + i + '"><span class="thumb-ring grid h-12 w-12 place-items-center overflow-hidden rounded-full border border-white bg-gradient-to-br from-teal-100 to-indigo-100 text-sm font-semibold text-teal-800 transition">' + (m.image ? '<img src="' + m.image + '" alt="" class="h-full w-full object-cover object-top">' : m.initials) + '</span><span class="mt-2 text-[11px] font-semibold text-slate-800">' + m.name.split(' ')[0] + ' ' + m.name.split(' ').slice(-1)[0] + '</span><span class="mt-1 max-w-full truncate text-[9px] text-slate-500">' + m.role + '</span></button>').join('');
+    const teamTabs = [...strip.querySelectorAll('.team-tab')];
+    function showMember(index) {current = (index + members.length) % members.length; const m = members[current], copy = document.getElementById('profile-copy'); copy.classList.remove('profile-copy'); void copy.offsetWidth; copy.classList.add('profile-copy'); document.getElementById('profile-name').textContent = m.name; document.getElementById('profile-role').textContent = m.role; document.getElementById('profile-kicker').textContent = m.kicker; document.getElementById('profile-bio').textContent = m.bio; document.getElementById('profile-count').innerHTML = String(current + 1).padStart(2, '0') + ' <span class="text-slate-300">/</span> ' + String(members.length).padStart(2, '0'); if (m.image) {image.src = m.image; image.alt = m.alt; image.classList.remove('hidden'); initials.classList.add('hidden')} else {image.classList.add('hidden'); initials.textContent = m.initials; initials.classList.remove('hidden'); initials.classList.add('grid')} document.getElementById('profile-social').innerHTML = m.social.map(function (item) {return '<a href="' + item[1] + '" target="_blank" rel="noopener noreferrer" aria-label="' + item[2] + ' for ' + m.name + '" class="grid h-9 w-9 place-items-center rounded-full border border-slate-300 bg-white/50 text-xs font-bold text-slate-600 transition hover:border-teal-700 hover:bg-teal-800 hover:text-white">' + item[0] + '</a>'}).join(''); teamTabs.forEach(function (tab, i) {const active = i === current; tab.setAttribute('aria-selected', active); tab.tabIndex = active ? 0 : -1; tab.classList.toggle('opacity-70', !active); tab.classList.toggle('bg-white/70', active); tab.classList.toggle('opacity-100', active)}); teamTabs[current].scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest', inline: 'center'});}
+    teamTabs.forEach(function (tab, i) {tab.addEventListener('click', function () {showMember(i)}); tab.addEventListener('keydown', function (e) {if (['ArrowRight', 'ArrowDown'].includes(e.key)) {e.preventDefault(); showMember(current + 1); teamTabs[current].focus()} else if (['ArrowLeft', 'ArrowUp'].includes(e.key)) {e.preventDefault(); showMember(current - 1); teamTabs[current].focus()} else if (e.key === 'Home') {e.preventDefault(); showMember(0); teamTabs[0].focus()} else if (e.key === 'End') {e.preventDefault(); showMember(members.length - 1); teamTabs[current].focus()} })});
+    document.getElementById('prev-member').addEventListener('click', function () {showMember(current - 1)}); document.getElementById('next-member').addEventListener('click', function () {showMember(current + 1)});
+  </script>
+</body>
+
+</html>
